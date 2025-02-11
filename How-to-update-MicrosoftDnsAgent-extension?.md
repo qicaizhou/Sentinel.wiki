@@ -28,6 +28,7 @@ Body
 
 
 ```
+Note: typeHandlerVersion can only be set as 1.x format for Azure VM, but for Arc VM, it can be set as 1.x.x format.
 
 # 2.Uninstall extension for Azure VM
 ![image](https://github.com/user-attachments/assets/d8b4d3aa-44b5-4896-87f0-edd8ed706d77)
